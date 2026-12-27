@@ -7,7 +7,7 @@ services:
     container_name: grafana
     environment:
       GF_SERVER_ROOT_URL: http://grafana.localhost/
-      GF_SERVER_SERVE_FROM_SUB_PATH: tru
+      GF_SERVER_SERVE_FROM_SUB_PATH: true
     restart: unless-stopped
     volumes:
       - grafana_data:/var/lib/grafana
